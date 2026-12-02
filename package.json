@@ -74,5 +74,18 @@
   },
   "dependencies": {
     "eventemitter3": "^4.0.7"
+  },
+  "codegenConfig": {
+    "name": "RNBackgroundActionsSpec",
+    "type": "modules",
+    "jsSrcsDir": "src",
+    "android": {
+      "javaPackageName": "com.asterinet.react.bgactions"
+    },
+    "ios": {
+      "modulesProvider": {
+        "RNBackgroundActions": "RNBackgroundActions"
+      }
+    }
   }
 }

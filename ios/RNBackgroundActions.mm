@@ -6,10 +6,6 @@
 }
 
 RCT_EXPORT_MODULE()
-- (NSArray<NSString *> *)supportedEvents
-{
-    return @[@"expiration"];
-}
 
 - (void) _start
 {
@@ -31,23 +27,36 @@ RCT_EXPORT_MODULE()
 
 - (void)onExpiration
 {
-    [self sendEventWithName:@"expiration"
-                       body:@{}];
+    [self emitOnExpiration];
 }
 
-RCT_EXPORT_METHOD(start:(NSDictionary *)options
-                  resolver:(RCTPromiseResolveBlock)resolve
-                  rejecter:(RCTPromiseRejectBlock)reject)
+- (void)start:(NSDictionary *)options
+      resolve:(RCTPromiseResolveBlock)resolve
+       reject:(RCTPromiseRejectBlock)reject
 {
     [self _start];
     resolve(nil);
 }
 
-RCT_EXPORT_METHOD(stop:(RCTPromiseResolveBlock)resolve
-                  rejecter:(RCTPromiseRejectBlock)reject)
+- (void)stop:(RCTPromiseResolveBlock)resolve
+      reject:(RCTPromiseRejectBlock)reject
 {
     [self _stop];
     resolve(nil);
+}
+
+// Android only: the JS never calls it on iOS, but the spec requires it on every platform.
+- (void)updateNotification:(NSDictionary *)options
+                   resolve:(RCTPromiseResolveBlock)resolve
+                    reject:(RCTPromiseRejectBlock)reject
+{
+    resolve(nil);
+}
+
+- (std::shared_ptr<facebook::react::TurboModule>)getTurboModule:
+    (const facebook::react::ObjCTurboModule::InitParams &)params
+{
+    return std::make_shared<facebook::react::NativeRNBackgroundActionsSpecJSI>(params);
 }
 
 @end

@@ -40,11 +40,19 @@ let package = Package(
             ],
             path: ".",
             sources: [
-                "RNBackgroundActions.m",
+                "RNBackgroundActions.mm",
             ],
             publicHeadersPath: "include",
             cSettings: [.headerSearchPath(".")],
+            // Same config-gated defines as React Native's own C++ targets, so the
+            // TurboModule (Objective-C++) matches the prebuilt React.framework ABI.
+            cxxSettings: [
+                .headerSearchPath("."),
+                .define("DEBUG", .when(configuration: .debug)),
+                .define("NDEBUG", .when(configuration: .release)),
+            ],
             linkerSettings: [.linkedFramework("UIKit"), .linkedFramework("Foundation")]
         ),
-    ]
+    ],
+    cxxLanguageStandard: .cxx20
 )

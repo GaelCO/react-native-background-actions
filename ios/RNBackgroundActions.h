@@ -1,6 +1,5 @@
-#import <React/RCTBridgeModule.h>
-#import <React/RCTEventEmitter.h>
+#import <RNBackgroundActionsSpec/RNBackgroundActionsSpec.h>
 
-@interface RNBackgroundActions : RCTEventEmitter<RCTBridgeModule>
+@interface RNBackgroundActions : NativeRNBackgroundActionsSpecBase <NativeRNBackgroundActionsSpec>
 
 @end

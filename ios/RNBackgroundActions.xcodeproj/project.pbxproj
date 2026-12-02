@@ -8,8 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		379852B93950BCF4EB85ADA5 /* Pods_RNBackgroundActions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12CAC3D778A2077AE84799FE /* Pods_RNBackgroundActions.framework */; };
-		6419269B1ECB4266009CF731 /* RNBackgroundActions.m in Sources */ = {isa = PBXBuildFile; fileRef = B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.m */; };
-		B3E7B58A1CC2AC0600A0062D /* RNBackgroundActions.m in Sources */ = {isa = PBXBuildFile; fileRef = B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.m */; };
+		6419269B1ECB4266009CF731 /* RNBackgroundActions.mm in Sources */ = {isa = PBXBuildFile; fileRef = B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.mm */; };
+		B3E7B58A1CC2AC0600A0062D /* RNBackgroundActions.mm in Sources */ = {isa = PBXBuildFile; fileRef = B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.mm */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -40,7 +40,7 @@
 		641926921ECB4257009CF731 /* libRNBackgroundActions.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libRNBackgroundActions.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		71DD9836C50E2FFD2D98ADD0 /* Pods-RNBackgroundActions.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RNBackgroundActions.debug.xcconfig"; path = "Target Support Files/Pods-RNBackgroundActions/Pods-RNBackgroundActions.debug.xcconfig"; sourceTree = "<group>"; };
 		B3E7B5881CC2AC0600A0062D /* RNBackgroundActions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RNBackgroundActions.h; sourceTree = "<group>"; };
-		B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RNBackgroundActions.m; sourceTree = "<group>"; };
+		B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = RNBackgroundActions.mm; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,7 +82,7 @@
 			isa = PBXGroup;
 			children = (
 				B3E7B5881CC2AC0600A0062D /* RNBackgroundActions.h */,
-				B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.m */,
+				B3E7B5891CC2AC0600A0062D /* RNBackgroundActions.mm */,
 				134814211AA4EA7D00B7C361 /* Products */,
 				641926921ECB4257009CF731 /* libRNBackgroundActions.a */,
 				62EDDBCED6A5B89493EF0704 /* Pods */,
@@ -204,7 +204,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B3E7B58A1CC2AC0600A0062D /* RNBackgroundActions.m in Sources */,
+				B3E7B58A1CC2AC0600A0062D /* RNBackgroundActions.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -212,7 +212,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6419269B1ECB4266009CF731 /* RNBackgroundActions.m in Sources */,
+				6419269B1ECB4266009CF731 /* RNBackgroundActions.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
